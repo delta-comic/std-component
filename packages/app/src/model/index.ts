@@ -1,4 +1,4 @@
-import { UniContentPage, type UniImage } from '@delta-comic/model'
+import { UniContentPage, type UniImage } from '@delta-comic/client'
 
 /**
  * 图片内容页基类。

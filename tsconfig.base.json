@@ -23,5 +23,20 @@
     "verbatimModuleSyntax": true
   },
   "files": [],
+  "vueCompilerOptions": {
+    "plugins": [
+      "vue-router/volar/sfc-typed-router",
+      "vue-router/volar/sfc-route-blocks"
+    ],
+    "strictTemplates": true
+  },
+  "contentMappers": [
+    {
+      "package": "vize",
+      "extensions": [
+        ".vue"
+      ]
+    }
+  ],
   "references": [{ "path": "./packages/app/tsconfig.json" }, { "path": "./tsconfig.node.json" }]
 }

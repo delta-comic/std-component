@@ -1,11 +1,11 @@
 {
   "ignorePatterns": [
     ".agents/**",
-    "components.d.ts",
     "typed-router.d.ts",
+    "bindings.ts",
     "**/permissions/**",
-    "**/worker-configuration.d.ts",
-    "*.md"
+    "*.md",
+    "packages/app/public/runtime/**"
   ],
   "endOfLine": "lf",
   "semi": false,
@@ -13,7 +13,9 @@
   "printWidth": 100,
   "tabWidth": 2,
   "singleQuote": true,
-  "sortPackageJson": { "sortScripts": true },
+  "sortPackageJson": {
+    "sortScripts": true
+  },
   "arrowParens": "avoid",
   "jsxSingleQuote": true,
   "singleAttributePerLine": false,
@@ -22,8 +24,15 @@
     "preserveDuplicates": true,
     "preserveWhitespace": true,
     "stylesheet": "./packages/app/src/index.css",
-    "attributes": ["overlayClass", ":class", "Class"],
-    "functions": ["twMerge", "cn"]
+    "attributes": [
+      "overlayClass",
+      ":class",
+      "Class"
+    ],
+    "functions": [
+      "twMerge",
+      "cn"
+    ]
   },
   "bracketSameLine": false,
   "bracketSpacing": true,
@@ -36,12 +45,29 @@
   "trailingComma": "all",
   "sortImports": {
     "groups": [
-      ["builtin"],
-      ["external", "type-external"],
-      ["internal", "type-internal"],
-      ["parent", "type-parent"],
-      ["sibling", "type-sibling"],
-      ["index", "type-index"]
+      [
+        "builtin"
+      ],
+      [
+        "external",
+        "type-external"
+      ],
+      [
+        "internal",
+        "type-internal"
+      ],
+      [
+        "parent",
+        "type-parent"
+      ],
+      [
+        "sibling",
+        "type-sibling"
+      ],
+      [
+        "index",
+        "type-index"
+      ]
     ]
   }
 }

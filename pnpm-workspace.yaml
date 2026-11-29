@@ -4,63 +4,50 @@ packages:
 catalogMode: strict
 cleanupUnusedCatalogs: true
 
-allowBuilds:
-  core-js: true
-  esbuild: true
-  sharp: true
-  workerd: true
-
 catalog:
-  '@commitlint/cli': ^21.2.2
-  '@commitlint/config-conventional': ^21.2.2
-  '@delta-comic/db': '3.0.0-next.19'
-  '@delta-comic/model': '3.0.0-next.19'
-  '@delta-comic/plugin': '3.0.0-next.19'
-  '@delta-comic/ui': '3.0.0-next.19'
-  '@delta-comic/utils': '3.0.0-next.19'
-  '@pinia/colada': ^1.4.2
-  '@semantic-release/commit-analyzer': ^13.0.1
-  '@semantic-release/github': ^12.0.9
-  '@semantic-release/release-notes-generator': ^14.1.1
-  '@tailwindcss/vite': ^4.3.3
-  '@types/node': 25.9.0
+  hls.js: ^1.7.5-0.canary.12111
+  artplayer: ^5.4.0
+  '@delta-comic/client': ^3.0.0-next.26
+  '@delta-comic/release-cli': ^3.0.0-next.26
   '@vicons/antd': ^0.13.0
   '@vicons/material': ^0.13.0
-  '@vitejs/plugin-vue': ^6.0.8
-  '@vueuse/core': ^14.4.0
-  '@vitest/coverage-v8': 4.1.10
-  artplayer: ^5.4.0
-  browserslist: ^4.28.8
-  commitlint-plugin-cspell: ^0.9.4
-  cspell: ^10.0.1
-  dayjs: ^2.0.0-alpha.4
-  dompurify: ^3.4.13
-  es-toolkit: ^1.50.0
-  happy-dom: ^20.11.1
-  hls.js: ^1.7.0-rc.3
+  '@semantic-release/changelog': ^7.0.0
+  '@semantic-release/release-notes-generator': ^14.1.1
+  semantic-release: ^26.0.1
+  '@commitlint/cli': ^21.2.4
+  '@commitlint/config-conventional': ^21.2.4
+  '@pinia/colada': ^1.4.9
+  '@tailwindcss/vite': ^4.3.5
+  '@vizejs/vite-plugin': ^0.815.0
+  '@vitest/coverage-v8': 5.1.1
+  browserslist: ^4.29.5
+  commitlint-plugin-cspell: ^0.9.5
+  cspell: ^10.4.1
+  dayjs: ^1.11.23
   lightningcss: ^1.33.0
-  naive-ui: ^2.44.1
-  oxlint-tsgolint: ^7.0.2001
-  semantic-release: ^25.0.8
-  swiper: ^14.1.0
-  tailwindcss: ^4.3.3
-  typescript: npm:typescript-native-bridge@6.0.3-bridge.8.tsgo.7.0.2
-  unplugin-vue-components: 32.1.0
-  vite: npm:@voidzero-dev/vite-plus-core@0.2.9
-  vite-plus: ^0.2.9
-  vitest: 4.1.10
-  vue: ^3.6.0-rc.4
-  vue-component-type-helpers: ^3.3.9
-  vue-router: ^5.2.0
-  vue-tsc: ^3.3.9
-  rolldown-plugin-dts: ^0.28.2
+  naive-ui: ^2.45.3
+  dompurify: 3.5.0
+  tailwindcss: ^4.3.5
+  twlinter: ^0.8.0
+  tsrs: 7.1.0-beta.tsrs5
+  typescript: npm:typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite-plus: 1.8.0
+  vue-tsc: ^3.3.14
+  vize: ^0.815.0
+  vue: 3.6.0-rc.17
+  happy-dom: ^21.0.4
+  vitest: 5.1.2
+  vue-component-type-helpers: 4.0.0-alpha.4
+  es-toolkit: 1.53.2
+  swiper: 14.5.0
+  vue-router: 5.5.3
+  rolldown-plugin-dts: ^0.30.2
+  
 overrides:
-  typescript: npm:typescript-native-bridge@6.0.3-bridge.8.tsgo.7.0.2
-  '@c4312/blake3-internal': ^3.0.0
-  brace-expansion@1.1.15: 1.1.18
-  fast-uri@3.1.3: 3.1.5
-  vite: 'catalog:'
-  vitest: 'catalog:'
+  typescript: 'catalog:'
+  vite@*: 'catalog:'
+  vitest@*: 'catalog:'
 
 peerDependencyRules:
   allowAny:
@@ -69,25 +56,17 @@ peerDependencyRules:
   allowedVersions:
     vite: '*'
     vitest: '*'
-
 minimumReleaseAgeExclude:
-  - '@delta-comic/db@3.0.0-next.19'
-  - '@delta-comic/downloader@3.0.0-next.19'
-  - '@delta-comic/logger@3.0.0-next.19'
-  - '@delta-comic/model@3.0.0-next.19'
-  - '@delta-comic/plugin@3.0.0-next.19'
-  - '@delta-comic/ui@3.0.0-next.19'
-  - '@delta-comic/utils@3.0.0-next.19'
-  - hls.js@1.7.0-rc.3
-  - '@vue/compiler-core@3.6.0-rc.4'
-  - '@vue/compiler-dom@3.6.0-rc.4'
-  - '@vue/compiler-sfc@3.6.0-rc.4'
-  - '@vue/compiler-ssr@3.6.0-rc.4'
-  - '@vue/compiler-vapor@3.6.0-rc.4'
-  - '@vue/reactivity@3.6.0-rc.4'
-  - '@vue/runtime-core@3.6.0-rc.4'
-  - '@vue/runtime-dom@3.6.0-rc.4'
-  - '@vue/runtime-vapor@3.6.0-rc.4'
-  - '@vue/server-renderer@3.6.0-rc.4'
-  - '@vue/shared@3.6.0-rc.4'
-  - vue@3.6.0-rc.4
+  - '@vizejs/native-darwin-arm64@0.815.0'
+  - '@vizejs/native-darwin-x64@0.815.0'
+  - '@vizejs/native-linux-arm64-gnu@0.815.0'
+  - '@vizejs/native-linux-arm64-musl@0.815.0'
+  - '@vizejs/native-linux-x64-gnu@0.815.0'
+  - '@vizejs/native-linux-x64-musl@0.815.0'
+  - '@vizejs/native-win32-arm64-msvc@0.815.0'
+  - '@vizejs/native-win32-x64-msvc@0.815.0'
+  - '@vizejs/native@0.815.0'
+  - '@vizejs/unplugin@0.815.0'
+  - '@vizejs/vite-plugin@0.815.0'
+  - vize@0.815.0
+  - vue-component-type-helpers@4.0.0-alpha.4
