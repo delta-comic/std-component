@@ -55,6 +55,6 @@
       "url": "https://img.shields.io/github/downloads/delta-comic/delta-comic-plugin-layout/total"
     }
   ],
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.26.0",
   "readme": "./README.md"
 }
